@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Inventory & Stock Management Analytics
 
 A simple menu-driven project built with **NumPy + Pandas + MySQL**.
@@ -49,3 +50,7 @@ opening stock + total purchased - total sold
 
 Pandas `groupby()` adds the transactions, and NumPy performs the numeric
 calculations. This keeps the database simple and avoids incorrect stock values.
+=======
+# Inventory-Stock-Management-Analytics
+Inventory Management Project
+>>>>>>> 9b79d1c384151ca32003fd6f22843218ae1ccc03
